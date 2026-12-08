@@ -1,6 +1,6 @@
 
 {
-  "title": "Politics of Drought",
+  "title": "Drumming for Love: Drought and the Politics of Environmental Measurement",
   "year": "2026",
   "tags": [
     "Atmospheres",
@@ -8,7 +8,7 @@
     "Infrastructures",
     "Computation"
   ],
-  "description": "Environmental observation, ecological thresholds and drought governance.",
+  "description": "A recent presentation of the project at the Explorations on Sound and New Media Art Conference 2026, under the theme On Territories: Speculative Practices, Transgressing and Belonging, at the University of Porto, explored the possibility of unpacking the infrastructures of environmental measurement and regulation, particularly those underlying the definition and governance of minimum ecological flow.\n\nDrawing on systems thinking, the web-based environment is used to map the relationships between scientific observations, indices, models, regulatory frameworks, and their ecological consequences, treating the webpage as a medium through which to perform the research. Inspired by the idea of a mesocosm, a constructed world operating according to its own rules, the digital environment brings together images, videos, sounds, documents, and external links within a navigable spatial structure, experimenting with the web as a form of multidimensional cartography, bringing together different scales, temporalities, forms of evidence, and systems of knowledge to explore new possibilities for mapping and cartographic representation.",
   "cover": "cover.jpg",
   "content": [
     {
@@ -18,6 +18,9 @@
     }
   ],
   "credits": {
-    "Artist / Researcher": "Erzë Dinarama"
+    "Research presentation": "Explorations on Sound and New Media Art (ESNMA) Conference",
+    "Theme": "On Territories: Speculative Practices, Transgressing and Belonging",
+    "Institution": "CITAR - Research Centre for Science and Technology of the Arts, School of Arts, Universidade Católica Portuguesa",
+    "Location": "Porto, Portugal, 2026"
   }
 }
