@@ -1,5 +1,6 @@
+
 {
-  "title": "Drought Research",
+  "title": "Politics of Drought",
   "year": "2026",
   "tags": [
     "Atmospheres",
@@ -9,7 +10,13 @@
   ],
   "description": "Environmental observation, ecological thresholds and drought governance.",
   "cover": "cover.jpg",
-  "content": [],
+  "content": [
+    {
+      "type": "embed",
+      "title": "Politics of Drought",
+      "url": "https://erzedinarama.github.io/The-politics-of-drought-/"
+    }
+  ],
   "credits": {
     "Artist / Researcher": "Erzë Dinarama"
   }
